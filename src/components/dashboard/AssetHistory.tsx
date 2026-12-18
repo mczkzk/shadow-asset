@@ -265,11 +265,8 @@ export default function AssetHistory({
                 width={72}
               />
               <Tooltip
-                formatter={(value: unknown, name: string) => [
-                  formatJpy(Number(value)),
-                  name,
-                ]}
-                labelFormatter={formatDate}
+                formatter={(value, name) => [formatJpy(Number(value)), name]}
+                labelFormatter={(label) => formatDate(Number(label))}
               />
               {keys.map((key) => (
                 <Area
