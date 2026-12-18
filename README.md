@@ -23,8 +23,8 @@ A privacy-first asset simulator. Without connecting to any external financial se
 
 ## Prerequisites
 
-- [Rust](https://rustup.rs/) (stable)
-- [Node.js](https://nodejs.org/) v20+
+- [Rust](https://rustup.rs/) (version pinned in `rust-toolchain.toml`; rustup installs it automatically)
+- [Node.js](https://nodejs.org/) (version pinned in `.node-version`; nodenv and similar tools pick it up)
 - macOS (current target platform)
 
 ## Development
