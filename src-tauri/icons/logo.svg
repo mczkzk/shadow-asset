@@ -1,8 +1,8 @@
-<!-- Two yen coins: an app about money. Orange is the color of well-known household account apps. The ground, gray with a pale yellow corner at the top right, is the same in all of the owner's icons. After a change, draw this at 1024 px and make the other files from that with: npm run tauri icon -->
+<!-- Two yen coins: an app about money. Orange is the color of well-known household account apps. The ground, nearly white and gray with a pale yellow corner at the top right, is the same in all of the owner's icons. After a change, draw this at 1024 px and make the other files from that with: npm run tauri icon -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
   <defs>
     <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="100" y1="100" x2="924" y2="924"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#ffecaa"/></linearGradient>
-    <linearGradient id="middle" gradientUnits="userSpaceOnUse" x1="100" y1="100" x2="924" y2="924"><stop offset="0" stop-color="#eff1f5"/><stop offset="1" stop-color="#eaecf2"/></linearGradient>
+    <linearGradient id="middle" gradientUnits="userSpaceOnUse" x1="100" y1="100" x2="924" y2="924"><stop offset="0" stop-color="#f8f9fb"/><stop offset="1" stop-color="#f4f5f9"/></linearGradient>
     <linearGradient id="dark" gradientUnits="userSpaceOnUse" x1="100" y1="100" x2="924" y2="924"><stop offset="0" stop-color="#e5e8ee"/><stop offset="1" stop-color="#dfe2ea"/></linearGradient>
     <clipPath id="ground"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath>
   </defs>
